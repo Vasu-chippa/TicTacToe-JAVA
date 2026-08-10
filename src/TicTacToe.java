@@ -11,6 +11,7 @@ public class TicTacToe {
         this.playerO = playerO;
     }
 
+    
     public void play(Scanner scanner) {
         board.reset();
         while (true) {
